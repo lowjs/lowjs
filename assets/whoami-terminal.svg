@@ -36,7 +36,13 @@
     <g font-family="Menlo, Consolas, 'Liberation Mono', monospace">
       <text x="84" y="30" fill="#c1d5c8" font-size="16">lowjs@github:~</text>
       <text x="35" y="91" font-size="23" fill="#dbe9df" xml:space="preserve"><tspan fill="#adf784">$</tspan> <tspan class="character" style="--at:.20s">w</tspan><tspan class="character" style="--at:.30s">h</tspan><tspan class="character" style="--at:.40s">o</tspan><tspan class="character" style="--at:.50s">a</tspan><tspan class="character" style="--at:.60s">m</tspan><tspan class="character" style="--at:.70s">i</tspan></text>
-      <text x="35" y="176" fill="#ebf9ee" font-size="76" font-weight="700"><tspan class="character" style="--at:1.02s">l</tspan><tspan class="character" style="--at:1.16s">o</tspan><tspan class="character" style="--at:1.30s">w</tspan><tspan class="character" style="--at:1.44s">j</tspan><tspan class="character" style="--at:1.58s">s</tspan></text>
+      <g transform="translate(35 176)" fill="#ebf9ee" font-size="76" font-weight="700" text-anchor="middle">
+        <text x="23" class="character" style="--at:1.02s">l</text>
+        <text x="69" class="character" style="--at:1.16s">o</text>
+        <text x="115" class="character" style="--at:1.30s">w</text>
+        <text x="161" class="character" style="--at:1.44s">j</text>
+        <text x="207" class="character" style="--at:1.58s">s</text>
+      </g>
       <rect x="276" y="121" width="13" height="58" rx="2" fill="#adf784" class="cursor"/>
       <text x="37" y="224" fill="#b7cbbf" font-size="20">Algorithms / Machine learning</text>
       <text x="35" y="287" font-size="18"><tspan fill="#adf784">$</tspan><tspan fill="#e2efe6"> printf '%s' lowjs | shasum -a 256</tspan></text>
