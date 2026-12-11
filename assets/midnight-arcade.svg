@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Midnight Arcade</title>
+  <desc id="desc">A tiny mint spaceship drifts across a violet planet in a retro arcade scene.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#121532"/><stop offset="1" stop-color="#080b1a"/>
+    </linearGradient>
+    <linearGradient id="planet" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#ad90fa"/><stop offset=".56" stop-color="#6550b7"/><stop offset="1" stop-color="#29225c"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="880" height="340" rx="20"/></clipPath>
+    <clipPath id="disc"><circle cx="618" cy="162" r="77"/></clipPath>
+  </defs>
+  <style>
+    .ship { animation: drift 5s ease-in-out infinite; }
+    .thrust { animation: pulse .8s steps(3,end) infinite alternate; }
+    .twinkle { animation: twinkle 4s ease-in-out infinite alternate; }
+    .late { animation-delay: -2s; }
+    .comet { animation: streak 9s linear infinite; opacity: 0; }
+    @keyframes drift { 0%,100% {transform:translate(-14px,5px)} 50% {transform:translate(14px,-8px)} }
+    @keyframes pulse { from {opacity:.42} to {opacity:1} }
+    @keyframes twinkle { from {opacity:.3} to {opacity:1} }
+    @keyframes streak { 0%,52% {opacity:0;transform:translate(40px,-14px)} 57% {opacity:.8} 71%,100% {opacity:0;transform:translate(-116px,48px)} }
+    @media (prefers-reduced-motion: reduce) { .ship,.thrust,.twinkle,.comet { animation:none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="340" fill="url(#sky)"/>
+    <path d="M30 259H850 M30 281H850 M30 310H850 M430 251L352 340 M490 251L461 340 M550 251L568 340 M610 251L676 340 M670 251L787 340 M730 251L880 333" fill="none" stroke="#262746" opacity=".64"/>
+    <path d="M30 66V30H65 M815 30H850V66 M30 274V310H65 M815 310H850V274" fill="none" stroke="#58608d" stroke-width="1.5"/>
+    <g fill="#8b93c1">
+      <circle cx="409" cy="76" r="2"/><circle cx="459" cy="148" r="1.5"/><circle cx="522" cy="91" r="1.5"/><circle cx="748" cy="72" r="2"/><circle cx="815" cy="175" r="1.5"/><circle cx="785" cy="226" r="1.8"/><circle cx="726" cy="248" r="1.5"/><circle cx="491" cy="234" r="2"/>
+    </g>
+    <g fill="none" stroke="#d0c1ff" stroke-width="2">
+      <path class="twinkle" d="M478 109v12m-6-6h12 M777 111v14m-7-7h14"/>
+      <path class="twinkle late" d="M804 87v8m-4-4h8 M725 202v10m-5-5h10"/>
+      <path class="comet" d="M771 54l33-11" stroke-linecap="round"/>
+    </g>
+    <circle cx="618" cy="162" r="83" fill="none" stroke="#544784" opacity=".7"/>
+    <circle cx="618" cy="162" r="77" fill="url(#planet)"/>
+    <g clip-path="url(#disc)" fill="#d8c7ff">
+      <path d="M530 145q62-56 162-52v16q-91 1-159 57z" opacity=".21"/>
+      <path d="M534 176q85-64 166-55v24q-76 0-163 56z" opacity=".14"/>
+      <path d="M547 213q87-58 159-49v12q-78 2-156 58z" opacity=".18"/>
+    </g>
+    <path d="M548 139c-39 27-62 51-56 65 8 18 75 5 150-29s129-77 121-95c-5-12-34-10-72 0" fill="none" stroke="#b8a1f5" stroke-width="2" opacity=".64"/>
+    <g transform="translate(678 185) rotate(-20)">
+      <g class="ship">
+        <path class="thrust" d="M-11 0l-34-8 8 8-8 8z" fill="#f4a4df"/>
+        <path d="M-12-9H8l11-5L35 0 19 14 8 9h-20l-8-9z" fill="#83fbd1" stroke="#172e37" stroke-width="2"/>
+        <path d="M8-9l-9-11 15 7m-6 22l-9 11 15-7" fill="#c7ffe8"/>
+        <path d="M14-4h10l5 4-5 4H14z" fill="#1d4052"/>
+      </g>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="66" y="107" fill="#83fbd1" font-size="16" letter-spacing="3">●  FREE PLAY</text>
+      <text x="63" y="167" fill="#f0ecff" font-size="52" font-weight="700">MIDNIGHT</text>
+      <text x="63" y="222" fill="#c4b0ff" font-size="52" font-weight="700">ARCADE</text>
+      <text x="67" y="258" fill="#aeb5d9" font-size="15" letter-spacing="2">DEEP SPACE · SECTOR 01</text>
+    </g>
+  </g>
+</svg>
