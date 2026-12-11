@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="334" viewBox="0 0 900 334" role="img" aria-labelledby="title desc">
+  <title id="title">lowjs terminal</title>
+  <desc id="desc">A dark terminal with a lime prompt. A SHA-256 check of the string lowjs returns a fingerprint beginning 0c94b8dca99bc87f. The terminal is ready.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#0d1714"/>
+      <stop offset="1" stop-color="#080e0d"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#253a30" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="898" height="332" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .cursor { animation: blink 1.25s step-end infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="334" fill="url(#background)"/>
+    <rect width="900" height="48" fill="#15231d"/>
+    <path d="M0 48.5H900" stroke="#345044"/>
+    <circle cx="28" cy="24" r="4" fill="#adf784"/>
+    <circle cx="44" cy="24" r="4" fill="#688576"/>
+    <circle cx="60" cy="24" r="4" fill="#688576"/>
+    <path d="M32 227.5H868" stroke="#345044"/>
+    <g font-family="Menlo, Consolas, 'Liberation Mono', monospace">
+      <text x="84" y="30" fill="#c1d5c8" font-size="16">lowjs@github:~</text>
+      <text x="35" y="90" font-size="18"><tspan fill="#adf784">$</tspan><tspan fill="#b7cbbf"> whoami</tspan></text>
+      <text x="30" y="167" fill="#ebf9ee" font-size="86" font-weight="700" letter-spacing="-7">lowjs</text>
+      <text x="37" y="201" fill="#b7cbbf" font-size="20">Algorithms / Machine learning</text>
+      <text x="35" y="266" font-size="18"><tspan fill="#adf784">$</tspan><tspan fill="#e2efe6"> printf '%s' lowjs | shasum -a 256</tspan></text>
+      <text x="35" y="305" fill="#adf784" font-size="20">0c94b8dca99bc87f…</text>
+      <text x="864" y="304" text-anchor="end" fill="#b7cbbf" font-size="16">SHA-256</text>
+    </g>
+    <g transform="translate(632 77)" aria-hidden="true">
+      <rect width="235" height="124" rx="7" fill="#0a110f" stroke="#345044"/>
+      <rect x="1" y="1" width="233" height="122" rx="6" fill="url(#grid)"/>
+      <path d="M15 89H42V65H68V82H94V40H120V69H146V52H172V73H198V34H221" fill="none" stroke="#adf784" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle class="cursor" cx="221" cy="34" r="4" fill="#adf784"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="332" rx="16" fill="none" stroke="#345044" stroke-width="2"/>
+</svg>
