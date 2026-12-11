@@ -30,13 +30,15 @@
     </clipPath>
   </defs>
   <style>
-    .cursor { animation: blink 1.15s step-end 1.66s infinite backwards; }
+    .cursor {
+      animation: enter 1ms step-end 1.65s both,
+                 blink 1.15s step-end 1.66s infinite;
+    }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-    .cursor-entrance { animation: enter 1ms step-end 1.65s both; }
     @keyframes enter { from { opacity: 0; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
       .typed { clip-path: none; }
-      .cursor, .cursor-entrance { animation: none; }
+      .cursor { animation: none; }
     }
   </style>
   <g clip-path="url(#frame)">
@@ -49,9 +51,7 @@
       <text x="96" y="118" fill="#c2cdc4" font-size="35" textLength="132" lengthAdjust="spacingAndGlyphs" class="typed" clip-path="url(#type-command)">whoami</text>
       <text x="53" y="230" fill="#ecf1eb" font-size="128" font-weight="600" textLength="385" lengthAdjust="spacingAndGlyphs" class="typed" clip-path="url(#type-output)">lowjs</text>
     </g>
-    <g class="cursor-entrance">
-      <rect class="cursor" x="462" y="151" width="12" height="81" rx="2" fill="#91e7af"/>
-    </g>
+    <rect class="cursor" x="462" y="151" width="12" height="81" rx="2" fill="#91e7af"/>
   </g>
   <rect x="1" y="1" width="798" height="294" rx="18" fill="none" stroke="#3b5045" stroke-width="2"/>
 </svg>
