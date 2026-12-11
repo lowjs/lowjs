@@ -1,14 +1,6 @@
-![lowjs — terminal showing the SHA-256 fingerprint of the handle.](./assets/profile-terminal.svg)
+![Terminal animating the whoami command and its output, lowjs, followed by a SHA-256 fingerprint.](./assets/whoami-terminal.svg)
 
 I like problems with test cases and questions you can turn into experiments.
-
-## `$ ls projects/`
-
-| Project | What's inside |
-| :-- | :-- |
-| [`popularity`](https://github.com/lowjs/popularity) | A team-authored programming challenge with a problem statement, setup guide, and an automated grading workflow. |
-| [`DepressionML`](https://github.com/lowjs/DepressionML) | A University of Malaya machine-learning course project on depression. |
-| [`LungCancerPrediction`](https://github.com/lowjs/LungCancerPrediction) | A course project exploring lung cancer prediction. |
 
 <details>
 <summary><code>$ verify fingerprint</code></summary>
