@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="228" viewBox="0 0 760 228" role="img" aria-labelledby="title desc">
+  <title id="title">lowjs terminal</title>
+  <desc id="desc">A Git diff check and the first 16 characters of a SHA-256 checksum, displayed with a blinking terminal cursor.</desc>
+  <defs><clipPath id="frame"><rect x="1" y="1" width="758" height="226" rx="12"/></clipPath></defs>
+  <style>
+    .line { animation: show .45s var(--delay) ease-out both; }
+    .cursor { animation: blink 1.2s step-end infinite; }
+    @keyframes show { from { opacity:.65 } to { opacity:1 } }
+    @keyframes blink { 0%,100% { opacity:1 } 50% { opacity:.18 } }
+    @media (prefers-reduced-motion: reduce) { .line,.cursor { animation:none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="760" height="228" fill="#0d1419"/>
+    <rect width="760" height="46" fill="#151e24"/>
+    <path d="M0 46.5H760" stroke="#304047"/>
+    <g fill="#708985"><circle cx="26" cy="23" r="3.5"/><circle cx="40" cy="23" r="3.5"/><circle cx="54" cy="23" r="3.5"/></g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" xml:space="preserve">
+      <text x="380" y="29" fill="#a2b3b5" text-anchor="middle" font-size="18">lowjs@localhost:~</text>
+      <text x="28" y="84" class="line" style="--delay:.2s"><tspan fill="#7fdfb1">$</tspan><tspan fill="#e2eeea"> git diff --check</tspan></text>
+      <text x="28" y="122" class="line" style="--delay:.35s"><tspan fill="#7fdfb1">$</tspan><tspan fill="#e2eeea"> printf lowjs </tspan><tspan fill="#7fdfb1">|</tspan><tspan fill="#e2eeea"> sha256sum </tspan><tspan fill="#7fdfb1">|</tspan><tspan fill="#e2eeea"> cut -c1-16</tspan></text>
+      <text x="28" y="155" fill="#a2b3b5" class="line" style="--delay:.55s">0c94b8dca99bc87f</text>
+      <g class="line" style="--delay:.75s" fill="#7fdfb1">
+        <text x="28" y="194">$</text><rect x="56" y="176" width="12" height="21" rx="1" class="cursor"/>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="758" height="226" rx="12" fill="none" stroke="#34474e" stroke-width="2"/>
+</svg>
