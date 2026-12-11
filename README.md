@@ -1,4 +1,4 @@
-![Terminal typing whoami and displaying lowjs with a blinking cursor.](https://raw.githubusercontent.com/lowjs/lowjs/89006e4051988ea03ee5a1f82d9858eef5a241b5/assets/whoami-terminal.svg)
+![Terminal typing whoami and displaying lowjs with a blinking cursor.](https://raw.githubusercontent.com/lowjs/lowjs/e466cb968fcdcdb43a6e39cb0b647473f1599d0d/assets/whoami-terminal.svg)
 
 I like problems with test cases and questions you can turn into experiments.
 
