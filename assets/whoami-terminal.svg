@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" role="img" aria-labelledby="title desc">
+  <title id="title">lowjs terminal</title>
+  <desc id="desc">The prompt types whoami, then prints lowjs one letter at a time and leaves a blinking cursor. A SHA-256 check of lowjs returns a fingerprint beginning 0c94b8dca99bc87f.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#0d1714"/>
+      <stop offset="1" stop-color="#080e0d"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#253a30" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="898" height="352" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .character { animation: type-in 1ms step-end var(--at) both; }
+    .cursor {
+      animation: type-in 1ms step-end 1.74s both,
+                 blink 1s step-end 1.75s infinite;
+    }
+    @keyframes type-in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .character, .cursor { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="354" fill="url(#background)"/>
+    <rect width="900" height="48" fill="#15231d"/>
+    <path d="M0 48.5H900" stroke="#345044"/>
+    <circle cx="28" cy="24" r="4" fill="#adf784"/>
+    <circle cx="44" cy="24" r="4" fill="#688576"/>
+    <circle cx="60" cy="24" r="4" fill="#688576"/>
+    <path d="M32 248.5H868" stroke="#345044"/>
+    <g font-family="Menlo, Consolas, 'Liberation Mono', monospace">
+      <text x="84" y="30" fill="#c1d5c8" font-size="16">lowjs@github:~</text>
+      <text x="35" y="91" font-size="23" fill="#dbe9df" xml:space="preserve"><tspan fill="#adf784">$</tspan> <tspan class="character" style="--at:.20s">w</tspan><tspan class="character" style="--at:.30s">h</tspan><tspan class="character" style="--at:.40s">o</tspan><tspan class="character" style="--at:.50s">a</tspan><tspan class="character" style="--at:.60s">m</tspan><tspan class="character" style="--at:.70s">i</tspan></text>
+      <text x="35" y="176" fill="#ebf9ee" font-size="76" font-weight="700"><tspan class="character" style="--at:1.02s">l</tspan><tspan class="character" style="--at:1.16s">o</tspan><tspan class="character" style="--at:1.30s">w</tspan><tspan class="character" style="--at:1.44s">j</tspan><tspan class="character" style="--at:1.58s">s</tspan></text>
+      <rect x="276" y="121" width="13" height="58" rx="2" fill="#adf784" class="cursor"/>
+      <text x="37" y="224" fill="#b7cbbf" font-size="20">Algorithms / Machine learning</text>
+      <text x="35" y="287" font-size="18"><tspan fill="#adf784">$</tspan><tspan fill="#e2efe6"> printf '%s' lowjs | shasum -a 256</tspan></text>
+      <text x="35" y="326" fill="#adf784" font-size="20">0c94b8dca99bc87f…</text>
+      <text x="864" y="325" text-anchor="end" fill="#b7cbbf" font-size="16">SHA-256</text>
+    </g>
+    <g transform="translate(632 77)" aria-hidden="true">
+      <rect width="235" height="124" rx="7" fill="#0a110f" stroke="#345044"/>
+      <rect x="1" y="1" width="233" height="122" rx="6" fill="url(#grid)"/>
+      <path d="M15 89H42V65H68V82H94V40H120V69H146V52H172V73H198V34H221" fill="none" stroke="#adf784" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="221" cy="34" r="4" fill="#adf784"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="352" rx="16" fill="none" stroke="#345044" stroke-width="2"/>
+</svg>
