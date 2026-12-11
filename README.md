@@ -1,1 +1,1 @@
-![Midnight Arcade — a mint spaceship drifts past a purple planet under twinkling stars.](./assets/midnight-arcade.svg)
+![lowjs terminal — Git diff check and a SHA-256 checksum, with a blinking cursor.](./assets/terminal.svg)
