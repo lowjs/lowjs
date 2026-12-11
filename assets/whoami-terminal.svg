@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-labelledby="title description">
   <title id="title">lowjs terminal</title>
-  <desc id="description">A terminal types whoami, prints lowjs, and leaves a blinking cursor.</desc>
+  <desc id="description">A terminal types whoami, prints lowjs, and leaves a blinking cursor. The right column shows the SHA-256 fingerprint of lowjs in hexadecimal.</desc>
   <defs>
     <radialGradient id="screen" cx="73%" cy="42%" r="78%">
       <stop stop-color="#17231d"/>
@@ -22,8 +22,8 @@
       </rect>
     </clipPath>
     <clipPath id="type-output">
-      <rect x="47" y="127" width="410" height="132">
-        <animate attributeName="width" values="0;82;159;237;314;410;410"
+      <rect x="47" y="142" width="344" height="113">
+        <animate attributeName="width" values="0;70;135;200;265;344;344"
           keyTimes="0;.55;.63;.71;.79;.87;1"
           calcMode="discrete" dur="1.75s" fill="freeze"/>
       </rect>
@@ -49,9 +49,21 @@
       <text x="47" y="36" fill="#a0afa5" font-size="17">~/profile</text>
       <text x="56" y="118" fill="#91e7af" font-size="35">$</text>
       <text x="96" y="118" fill="#c2cdc4" font-size="35" textLength="132" lengthAdjust="spacingAndGlyphs" class="typed" clip-path="url(#type-command)">whoami</text>
-      <text x="53" y="230" fill="#ecf1eb" font-size="128" font-weight="600" textLength="385" lengthAdjust="spacingAndGlyphs" class="typed" clip-path="url(#type-output)">lowjs</text>
+      <text x="53" y="230" fill="#ecf1eb" font-size="108" font-weight="600" textLength="325" lengthAdjust="spacingAndGlyphs" class="typed" clip-path="url(#type-output)">lowjs</text>
+      <g font-size="13" aria-hidden="true">
+        <path d="M486 101V225" stroke="#3b5547"/>
+        <text x="508" y="114" fill="#9bbca9" font-size="14">SHA-256</text>
+        <text x="508" y="148" fill="#7e9788">0000</text>
+        <text x="553" y="148" fill="#99b8a6">0c 94 b8 dc a9 9b c8 7f</text>
+        <text x="508" y="172" fill="#7e9788">0008</text>
+        <text x="553" y="172" fill="#99b8a6">bf 44 7b ff d4 bb c0 ef</text>
+        <text x="508" y="196" fill="#7e9788">0010</text>
+        <text x="553" y="196" fill="#99b8a6">12 6a 5b e4 45 25 ac 56</text>
+        <text x="508" y="220" fill="#7e9788">0018</text>
+        <text x="553" y="220" fill="#99b8a6">c0 8e 44 ce a1 05 de 58</text>
+      </g>
     </g>
-    <rect class="cursor" x="462" y="151" width="12" height="81" rx="2" fill="#91e7af"/>
+    <rect class="cursor" x="397" y="163" width="11" height="69" rx="2" fill="#91e7af"/>
   </g>
   <rect x="1" y="1" width="798" height="294" rx="18" fill="none" stroke="#3b5045" stroke-width="2"/>
 </svg>
