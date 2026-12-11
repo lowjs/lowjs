@@ -1,62 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-labelledby="title description">
   <title id="title">lowjs terminal</title>
-  <desc id="desc">The prompt types whoami, then prints lowjs one letter at a time and leaves a blinking cursor. A SHA-256 check of lowjs returns a fingerprint beginning 0c94b8dca99bc87f.</desc>
+  <desc id="description">A terminal types whoami, prints lowjs, and leaves a blinking cursor.</desc>
   <defs>
-    <linearGradient id="background" x2="100%" y2="100%">
-      <stop stop-color="#0d1714"/>
-      <stop offset="1" stop-color="#080e0d"/>
+    <radialGradient id="screen" cx="73%" cy="42%" r="78%">
+      <stop stop-color="#17231d"/>
+      <stop offset="1" stop-color="#101412"/>
+    </radialGradient>
+    <linearGradient id="rule" x2="100%">
+      <stop stop-color="#5e9477" stop-opacity=".65"/>
+      <stop offset=".52" stop-color="#3e5a4b" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#3e5a4b" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20 0H0V20" fill="none" stroke="#253a30" stroke-width="1"/>
-    </pattern>
     <clipPath id="frame">
-      <rect x="1" y="1" width="898" height="352" rx="16"/>
+      <rect x="1" y="1" width="798" height="294" rx="18"/>
     </clipPath>
-    <clipPath id="output-reveal">
-      <rect x="33" y="106" width="244" height="93">
-        <animate attributeName="width" values="0;48;94;140;186;244;244"
-          keyTimes="0;0.58;0.66;0.74;0.82;0.9;1"
+    <clipPath id="type-command">
+      <rect x="94" y="85" width="146" height="52">
+        <animate attributeName="width" values="0;27;49;71;93;115;146;146"
+          keyTimes="0;.15;.26;.37;.48;.59;.7;1"
+          calcMode="discrete" dur=".9s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type-output">
+      <rect x="47" y="127" width="410" height="132">
+        <animate attributeName="width" values="0;82;159;237;314;410;410"
+          keyTimes="0;.55;.63;.71;.79;.87;1"
           calcMode="discrete" dur="1.75s" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
   <style>
-    .character { animation: type-in 1ms step-end var(--at) both; }
-    .cursor {
-      animation: type-in 1ms step-end 1.74s both,
-                 blink 1s step-end 1.75s infinite;
-    }
-    @keyframes type-in { from { opacity: 0; } to { opacity: 1; } }
+    .cursor { animation: blink 1.15s step-end 1.66s infinite backwards; }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    .cursor-entrance { animation: enter 1ms step-end 1.65s both; }
+    @keyframes enter { from { opacity: 0; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
-      .character, .cursor { animation: none; }
-      .output { clip-path: none; }
+      .typed { clip-path: none; }
+      .cursor, .cursor-entrance { animation: none; }
     }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="900" height="354" fill="url(#background)"/>
-    <rect width="900" height="48" fill="#15231d"/>
-    <path d="M0 48.5H900" stroke="#345044"/>
-    <circle cx="28" cy="24" r="4" fill="#adf784"/>
-    <circle cx="44" cy="24" r="4" fill="#688576"/>
-    <circle cx="60" cy="24" r="4" fill="#688576"/>
-    <path d="M32 248.5H868" stroke="#345044"/>
-    <g font-family="Menlo, Consolas, 'Liberation Mono', monospace">
-      <text x="84" y="30" fill="#c1d5c8" font-size="16">lowjs@github:~</text>
-      <text x="35" y="91" font-size="23" fill="#dbe9df" xml:space="preserve"><tspan fill="#adf784">$</tspan> <tspan class="character" style="--at:.20s">w</tspan><tspan class="character" style="--at:.30s">h</tspan><tspan class="character" style="--at:.40s">o</tspan><tspan class="character" style="--at:.50s">a</tspan><tspan class="character" style="--at:.60s">m</tspan><tspan class="character" style="--at:.70s">i</tspan></text>
-      <text x="35" y="176" fill="#ebf9ee" font-size="76" font-weight="700" textLength="230" lengthAdjust="spacingAndGlyphs" class="output" clip-path="url(#output-reveal)">lowjs</text>
-      <rect x="276" y="121" width="13" height="58" rx="2" fill="#adf784" class="cursor"/>
-      <text x="37" y="224" fill="#b7cbbf" font-size="20">Algorithms / Machine learning</text>
-      <text x="35" y="287" font-size="18"><tspan fill="#adf784">$</tspan><tspan fill="#e2efe6"> printf '%s' lowjs | shasum -a 256</tspan></text>
-      <text x="35" y="326" fill="#adf784" font-size="20">0c94b8dca99bc87f…</text>
-      <text x="864" y="325" text-anchor="end" fill="#b7cbbf" font-size="16">SHA-256</text>
+    <rect width="800" height="296" fill="url(#screen)"/>
+    <path d="M0 58H800" stroke="url(#rule)"/>
+    <circle cx="32" cy="30" r="4" fill="#83d8a4"/>
+    <g font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace">
+      <text x="47" y="36" fill="#a0afa5" font-size="17">~/profile</text>
+      <text x="56" y="118" fill="#91e7af" font-size="35">$</text>
+      <text x="96" y="118" fill="#c2cdc4" font-size="35" textLength="132" lengthAdjust="spacingAndGlyphs" class="typed" clip-path="url(#type-command)">whoami</text>
+      <text x="53" y="230" fill="#ecf1eb" font-size="128" font-weight="600" textLength="385" lengthAdjust="spacingAndGlyphs" class="typed" clip-path="url(#type-output)">lowjs</text>
     </g>
-    <g transform="translate(632 77)" aria-hidden="true">
-      <rect width="235" height="124" rx="7" fill="#0a110f" stroke="#345044"/>
-      <rect x="1" y="1" width="233" height="122" rx="6" fill="url(#grid)"/>
-      <path d="M15 89H42V65H68V82H94V40H120V69H146V52H172V73H198V34H221" fill="none" stroke="#adf784" stroke-width="2.4" stroke-linejoin="round"/>
-      <circle cx="221" cy="34" r="4" fill="#adf784"/>
+    <g class="cursor-entrance">
+      <rect class="cursor" x="462" y="151" width="12" height="81" rx="2" fill="#91e7af"/>
     </g>
   </g>
-  <rect x="1" y="1" width="898" height="352" rx="16" fill="none" stroke="#345044" stroke-width="2"/>
+  <rect x="1" y="1" width="798" height="294" rx="18" fill="none" stroke="#3b5045" stroke-width="2"/>
 </svg>
