@@ -1,4 +1,4 @@
-![Terminal animating the whoami command and its output, lowjs, followed by a SHA-256 fingerprint.](https://raw.githubusercontent.com/lowjs/lowjs/d17f09cddeff50c2eda4a1ad037ab5229e036f8f/assets/whoami-terminal.svg)
+![Terminal animating the whoami command and its output, lowjs, followed by a SHA-256 fingerprint.](https://raw.githubusercontent.com/lowjs/lowjs/c803119bafa97854146b0e850af48c393e523f99/assets/whoami-terminal.svg)
 
 I like problems with test cases and questions you can turn into experiments.
 
