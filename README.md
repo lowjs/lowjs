@@ -1,26 +1,14 @@
-![Terminal typing whoami and displaying lowjs with a blinking cursor, beside a hexadecimal SHA-256 fingerprint.](./assets/whoami-terminal.svg)
+![lowjs — three birds glide above cobalt waves and a vermilion sun.](./assets/tides.svg)
 
-I like problems with test cases and questions you can turn into experiments.
+**Hi, I’m Jin Seng.** I like problems with test cases and questions you can turn into experiments.
 
-<details>
-<summary><code>$ verify fingerprint</code></summary>
+### Selected projects
 
-On macOS:
+[**Popularity**](https://github.com/lowjs/popularity) · Algorithms<br>
+I co-wrote a [two-second coding challenge](https://github.com/lowjs/popularity/blob/main/Popularity.pdf). Can you rank metro stations by ticket sales before time runs out?
 
-```sh
-printf '%s' lowjs | shasum -a 256
-```
+[**DepressionML**](https://github.com/lowjs/DepressionML) · Jupyter<br>
+Explore a [logistic regression experiment](https://github.com/lowjs/DepressionML/blob/main/logisticRegressionTest.ipynb) and a [dashboard](https://github.com/lowjs/DepressionML/blob/main/dash.ipynb) built around depression data.
 
-On Linux:
-
-```sh
-printf '%s' lowjs | sha256sum
-```
-
-Both commands should return this SHA-256 fingerprint:
-
-```text
-0c94b8dca99bc87fbf447bffd4bbc0ef126a5be44525ac56c08e44cea105de58
-```
-
-</details>
+[**LungCancerPrediction**](https://github.com/lowjs/LungCancerPrediction) · R / Shiny<br>
+Compare survey responses from people with and without lung cancer in an interactive app.
