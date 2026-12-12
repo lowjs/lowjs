@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
 <title id="title">lowjs · Tides</title>
-<desc id="desc">A sailboat follows the waves beneath three gulls. The sun and crescent moon cross the sky from left to right, with a shooting star at night.</desc>
+<desc id="desc">A sailboat follows the waves beneath three gulls. The sun and crescent moon take turns rising and setting above the same waves, with a shooting star at night.</desc>
 <style>
 @keyframes tide {to{transform:translate(45px,-9px)}}
 @keyframes float {to{transform:translate(-28px,8px)}}
@@ -103,36 +103,20 @@
   100% { fill: #142758 }
 }
 @keyframes sunlight {
-  0%,100% { transform:translate(-500px,30px); fill:#ff7043; opacity:1 }
-  18% { transform:translate(-302px,-30px); fill:#ff9f36; opacity:1 }
-  32% { transform:translate(-134px,-29px); fill:#ff6334; opacity:1 }
-  49% { transform:translate(0,0); fill:#ff4d29; opacity:1 }
-  60% { transform:translate(75px,92px); fill:#ff6441; opacity:1 }
-  64% { transform:translate(92px,139px); opacity:0 }
-  87% { transform:translate(-592px,149px); opacity:0 }
-  93% { transform:translate(-560px,105px); fill:#ff8051; opacity:1 }
+  0%,100% { transform:translateY(70px); fill:#ff7043 }
+  9% { transform:translateY(0); fill:#ff9038 }
+  18% { transform:translateY(-31px); fill:#ff9f36 }
+  25% { transform:translateY(-40px); fill:#ff8436 }
+  32% { transform:translateY(-31px); fill:#ff6334 }
+  42% { transform:translateY(0); fill:#ff4d29 }
+  51% { transform:translateY(70px); fill:#ff5631 }
+  59%,91% { transform:translateY(145px); fill:#ff8051 }
 }
 @keyframes stars {0%,52%,97%,100%{opacity:0} 68%,84%{opacity:1}}
 @keyframes moonrise {
-  0%,55% { opacity:0; transform:translate(202px,243px) }
-  56% { transform:translate(202.0px,243.0px); opacity:0 }
-  58.5% { transform:translate(253.3px,203.9px); opacity:0.5 }
-  61% { transform:translate(304.5px,169.9px); opacity:1 }
-  63.5% { transform:translate(355.8px,141.2px); opacity:1 }
-  66% { transform:translate(407.0px,117.8px); opacity:1 }
-  68.5% { transform:translate(458.3px,99.5px); opacity:1 }
-  71% { transform:translate(509.5px,86.4px); opacity:1 }
-  73.5% { transform:translate(560.8px,78.6px); opacity:1 }
-  76% { transform:translate(612.0px,76.0px); opacity:1 }
-  78.5% { transform:translate(663.3px,78.6px); opacity:1 }
-  81% { transform:translate(714.5px,86.4px); opacity:1 }
-  83.5% { transform:translate(765.8px,99.5px); opacity:1 }
-  86% { transform:translate(817.0px,117.8px); opacity:1 }
-  88.5% { transform:translate(868.3px,141.2px); opacity:1 }
-  91% { transform:translate(919.5px,169.9px); opacity:1 }
-  93.5% { transform:translate(970.8px,203.9px); opacity:0.5 }
-  96% { transform:translate(1022.0px,243.0px); opacity:0 }
-  100% { opacity:0; transform:translate(1022px,243px) }
+  0%,59%,91%,100% { opacity:0; transform:translateY(270px) }
+  61%,89% { opacity:1; transform:translateY(230px) }
+  75% { opacity:1; transform:translateY(78px) }
 }
 @keyframes voyage {
   0% { transform:translate(-65.00px,154.79px) }
@@ -218,7 +202,7 @@
 .ink{animation:ink 96s linear infinite}
 .sun{animation:sunlight 96s linear infinite}
 .stars{animation:stars 96s ease-in-out infinite}
-.moon{animation:moonrise 96s linear infinite}
+.moon{animation:moonrise 96s ease-in-out infinite}
 .boat{animation:voyage 48s linear -12s infinite}
 .hull{animation:roll 2.6s ease-in-out infinite alternate}
 .meteor{animation:meteor 96s linear infinite}
@@ -274,7 +258,7 @@
   <circle cx="972" cy="117" r="1.2"/>
 </g>
 <g class="moon" opacity="0">
-  <path fill="#fff2cd" d="M18 -50 A53 53 0 1 0 50 28 A48 48 0 0 1 18 -50Z"/>
+  <path transform="translate(853 0)" fill="#fff2cd" d="M18 -50 A53 53 0 1 0 50 28 A48 48 0 0 1 18 -50Z"/>
 </g>
 <g class="meteor" opacity="0" transform="translate(0 0)">
   <path fill="#ffefd0" d="M978 28l97-42-96 45Z"/>
