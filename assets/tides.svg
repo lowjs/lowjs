@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
 <title id="title">lowjs · Tides</title>
-<desc id="desc">Three birds glide above the tides as sunrise turns to sunset and a crescent moon rises.</desc>
+<desc id="desc">A sailboat follows the waves beneath three gulls. The sun and crescent moon cross the sky from left to right, with a shooting star at night.</desc>
 <style>
 @keyframes tide {to{transform:translate(45px,-9px)}}
 @keyframes float {to{transform:translate(-28px,8px)}}
@@ -114,11 +114,100 @@
 }
 @keyframes stars {0%,52%,97%,100%{opacity:0} 68%,84%{opacity:1}}
 @keyframes moonrise {
-  0%,54%,96%,100% {opacity:0;transform:translateY(144px)}
-  69% {opacity:1;transform:translateY(8px)}
-  80% {opacity:1;transform:translateY(-12px)}
-  88% {opacity:.75;transform:translateY(15px)}
+  0%,55% { opacity:0; transform:translate(202px,243px) }
+  56% { transform:translate(202.0px,243.0px); opacity:0 }
+  58.5% { transform:translate(253.3px,203.9px); opacity:0.5 }
+  61% { transform:translate(304.5px,169.9px); opacity:1 }
+  63.5% { transform:translate(355.8px,141.2px); opacity:1 }
+  66% { transform:translate(407.0px,117.8px); opacity:1 }
+  68.5% { transform:translate(458.3px,99.5px); opacity:1 }
+  71% { transform:translate(509.5px,86.4px); opacity:1 }
+  73.5% { transform:translate(560.8px,78.6px); opacity:1 }
+  76% { transform:translate(612.0px,76.0px); opacity:1 }
+  78.5% { transform:translate(663.3px,78.6px); opacity:1 }
+  81% { transform:translate(714.5px,86.4px); opacity:1 }
+  83.5% { transform:translate(765.8px,99.5px); opacity:1 }
+  86% { transform:translate(817.0px,117.8px); opacity:1 }
+  88.5% { transform:translate(868.3px,141.2px); opacity:1 }
+  91% { transform:translate(919.5px,169.9px); opacity:1 }
+  93.5% { transform:translate(970.8px,203.9px); opacity:0.5 }
+  96% { transform:translate(1022.0px,243.0px); opacity:0 }
+  100% { opacity:0; transform:translate(1022px,243px) }
 }
+@keyframes voyage {
+  0% { transform:translate(-65.00px,154.79px) }
+  1.5625% { transform:translate(-44.22px,151.10px) }
+  3.125% { transform:translate(-23.44px,148.75px) }
+  4.6875% { transform:translate(-2.66px,147.72px) }
+  6.25% { transform:translate(18.13px,148.00px) }
+  7.8125% { transform:translate(38.91px,149.54px) }
+  9.375% { transform:translate(59.69px,152.28px) }
+  10.9375% { transform:translate(80.47px,156.15px) }
+  12.5% { transform:translate(101.25px,161.07px) }
+  14.0625% { transform:translate(122.03px,166.90px) }
+  15.625% { transform:translate(142.81px,173.54px) }
+  17.1875% { transform:translate(163.59px,180.84px) }
+  18.75% { transform:translate(184.38px,188.65px) }
+  20.3125% { transform:translate(205.16px,196.79px) }
+  21.875% { transform:translate(225.94px,205.11px) }
+  23.4375% { transform:translate(246.72px,213.43px) }
+  25% { transform:translate(267.50px,221.59px) }
+  26.5625% { transform:translate(288.28px,229.44px) }
+  28.125% { transform:translate(309.06px,236.82px) }
+  29.6875% { transform:translate(329.84px,243.60px) }
+  31.25% { transform:translate(350.63px,249.68px) }
+  32.8125% { transform:translate(371.41px,254.93px) }
+  34.375% { transform:translate(392.19px,259.29px) }
+  35.9375% { transform:translate(412.97px,262.68px) }
+  37.5% { transform:translate(433.75px,265.06px) }
+  39.0625% { transform:translate(454.53px,266.37px) }
+  40.625% { transform:translate(475.31px,266.60px) }
+  42.1875% { transform:translate(496.09px,265.73px) }
+  43.75% { transform:translate(516.88px,263.76px) }
+  45.3125% { transform:translate(537.66px,260.68px) }
+  46.875% { transform:translate(558.44px,256.51px) }
+  48.4375% { transform:translate(579.22px,251.25px) }
+  50% { transform:translate(600.00px,244.94px) }
+  51.5625% { transform:translate(620.78px,237.59px) }
+  53.125% { transform:translate(641.56px,229.45px) }
+  54.6875% { transform:translate(662.34px,222.09px) }
+  56.25% { transform:translate(683.13px,215.80px) }
+  57.8125% { transform:translate(703.91px,210.63px) }
+  59.375% { transform:translate(724.69px,206.59px) }
+  60.9375% { transform:translate(745.47px,203.72px) }
+  62.5% { transform:translate(766.25px,202.01px) }
+  64.0625% { transform:translate(787.03px,201.45px) }
+  65.625% { transform:translate(807.81px,202.01px) }
+  67.1875% { transform:translate(828.59px,203.64px) }
+  68.75% { transform:translate(849.38px,206.23px) }
+  70.3125% { transform:translate(870.16px,209.67px) }
+  71.875% { transform:translate(890.94px,213.79px) }
+  73.4375% { transform:translate(911.72px,218.41px) }
+  75% { transform:translate(932.50px,223.31px) }
+  76.5625% { transform:translate(953.28px,228.26px) }
+  78.125% { transform:translate(974.06px,233.02px) }
+  79.6875% { transform:translate(994.84px,237.35px) }
+  81.25% { transform:translate(1015.63px,241.05px) }
+  82.8125% { transform:translate(1036.41px,243.92px) }
+  84.375% { transform:translate(1057.19px,245.80px) }
+  85.9375% { transform:translate(1077.97px,246.57px) }
+  87.5% { transform:translate(1098.75px,246.16px) }
+  89.0625% { transform:translate(1119.53px,244.49px) }
+  90.625% { transform:translate(1140.31px,241.54px) }
+  92.1875% { transform:translate(1161.09px,237.32px) }
+  93.75% { transform:translate(1181.88px,231.83px) }
+  95.3125% { transform:translate(1202.66px,225.11px) }
+  96.875% { transform:translate(1223.44px,217.19px) }
+  98.4375% { transform:translate(1244.22px,208.11px) }
+  100% { transform:translate(1265.00px,197.92px) }
+}
+@keyframes roll { from {transform:rotate(-4deg) translateY(-1px)} to {transform:rotate(4deg) translateY(2px)} }
+@keyframes meteor {
+  0%,71%,100% {opacity:0;transform:translate(0,0)}
+  71.25% {opacity:1}
+  72.7% {opacity:0;transform:translate(-236px,104px)}
+}
+@keyframes lantern {0%,53%,97%,100% {opacity:0} 63%,89% {opacity:1}}
 @media (prefers-reduced-motion:no-preference) {
 .skyTop{animation:skyTop 96s linear infinite}
 .horizon{animation:horizon 96s linear infinite}
@@ -129,7 +218,11 @@
 .ink{animation:ink 96s linear infinite}
 .sun{animation:sunlight 96s linear infinite}
 .stars{animation:stars 96s ease-in-out infinite}
-.moon{animation:moonrise 96s ease-in-out infinite}
+.moon{animation:moonrise 96s linear infinite}
+.boat{animation:voyage 48s linear -12s infinite}
+.hull{animation:roll 2.6s ease-in-out infinite alternate}
+.meteor{animation:meteor 96s linear infinite}
+.lamp{animation:lantern 96s ease-in-out infinite}
 }
 </style>
 <defs>
@@ -180,7 +273,13 @@
   <circle cx="799" cy="15" r="1.2"/>
   <circle cx="972" cy="117" r="1.2"/>
 </g>
-<path class="moon" opacity="0" fill="#fff2cd" d="M870 44 A53 53 0 1 0 902 122 A48 48 0 0 1 870 44Z"/>
+<g class="moon" opacity="0">
+  <path fill="#fff2cd" d="M18 -50 A53 53 0 1 0 50 28 A48 48 0 0 1 18 -50Z"/>
+</g>
+<g class="meteor" opacity="0" transform="translate(0 0)">
+  <path fill="#ffefd0" d="M978 28l97-42-96 45Z"/>
+  <circle cx="978" cy="30" r="2.3" fill="#fff"/>
+</g>
 <circle class="sun" cx="853" cy="139" r="85" fill="#ff4d29"/>
 <text class="ink" x="42" y="59" fill="#102351" font-family="monospace" font-size="25" letter-spacing="1">lowjs</text>
 <g class="ink" fill="#142758"><g class="birds" transform="translate(600 0)">
@@ -259,6 +358,19 @@
 </g>
 </g>
 <g class="middle" stroke="#183ccc"><g class="front" stroke-width="1.7" fill="none">
+<g class="boat" transform="translate(630 234)" stroke="none">
+  <g class="hull">
+    <path fill="#182d59" d="M-40 -10 Q-5 -5 42 -13 L29 7 H-27Z"/>
+    <path fill="#fff2cf" d="M-5 -72 L-33 -16 L-5 -13Z"/>
+    <path fill="#e75936" d="M0 -64 Q20 -48 32 -18 L0 -13Z"/>
+    <path stroke="#243758" stroke-width="2" d="M-2 -80V-5"/>
+    <path fill="#e75936" d="M-3 -79L-20 -75L-3 -71Z"/>
+    <g class="lamp" opacity="0" fill="#ffdc8a">
+      <circle cx="-2" cy="-80" r="7" opacity=".22"/>
+      <circle cx="-2" cy="-80" r="2.7"/>
+    </g>
+  </g>
+</g>
 <path d="M-120 171C160 65 310 362 630 234 915 118 1010 365 1320 166V450H-120Z" class="sea" fill="#f8f6ed"/>
 <path d="M-120 176C163 67 310 365 633 236 919 121 1013 366 1320 170"/>
 <path d="M-120 180C166 70 310 368 637 238 923 125 1017 368 1320 174"/>
